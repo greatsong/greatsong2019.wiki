@@ -3,8 +3,9 @@
 
 [[2019년에도 신청곡은 계속 받습니다!]](https://goo.gl/Xyabw5)
 
-[[오늘의 수업 내용]](https://docs.google.com/forms/d/e/1FAIpQLScAnRpezrzzHhU14mDocixfT7-stAfeukLg_BlhgnHPh7gQmg/viewform?usp=sf_link)
-[[python 웹 교재(영문Web)]](http://interactivepython.org/runestone/static/pythonds/index.html)
+[[python 웹 교재(영문Web)]](http://interactivepython.org/runestone/static/pythonds/index.html)<br>
+[[오늘의 질문 - 컴퓨터과학, 문제해결, 알고리즘, 데이터구조]](https://docs.google.com/forms/d/e/1FAIpQLScAnRpezrzzHhU14mDocixfT7-stAfeukLg_BlhgnHPh7gQmg/viewform?usp=sf_link)
+
 
 ***
 
@@ -16,7 +17,7 @@
 4. 팀원과 함께 과제를 해결하는 과정에서의 소통 능력
 5. 배움의 과정을 성찰하고 기록하는 반성적 태도
 6. 문제를 새로운 관점에서 해석하고 새로운 방식으로 해결하려는 창의적 사고력
-7. 적절한 데이터 구조를 활용해 주어진 문제를 절차적으로 해결할 수 있는 문제해결력
+7. 적절한 데이터 구조를 활용해 주어진 문제를 효율적으로 해결할 수 있는 문제해결력
 
 ***
 ### 자기주도적 학습을 위한 자료 안내
