@@ -18,11 +18,11 @@
 6. 문제를 새로운 관점에서 해석하고 새로운 방식으로 해결하려는 창의적 사고력
 7. 적절한 데이터 구조를 활용해 주어진 문제를 절차적으로 해결할 수 있는 문제해결력
 
-
+***
 ### 자기주도적 학습을 위한 자료 안내
 
 [[python 배포판 Anaconda 다운로드]](https://www.anaconda.com/download/)
 
 [[python 웹 교재(영문Web)]](http://interactivepython.org/runestone/static/pythonds/index.html)
 
-[[python PDF 교재(영문)]](https://www.cs.auckland.ac.nz/courses/compsci105s1c/resources/ProblemSolvingwithAlgorithmsandDataStructures.pdf
+[[python PDF 교재(영문)]](https://www.cs.auckland.ac.nz/courses/compsci105s1c/resources/ProblemSolvingwithAlgorithmsandDataStructures.pdf)
