@@ -3,9 +3,10 @@
 
 [[2019년에도 신청곡은 계속 받습니다!]](https://goo.gl/Xyabw5)
 
-[[python 웹 교재(영문Web)]](http://interactivepython.org/runestone/static/pythonds/index.html)<br>
+[[2019학년도 정보과학 주교재(Web version)]](http://interactivepython.org/runestone/static/pythonds/index.html)<br>
 [[오늘의 질문 - 컴퓨터과학, 문제해결, 알고리즘, 데이터구조]](https://docs.google.com/forms/d/e/1FAIpQLScAnRpezrzzHhU14mDocixfT7-stAfeukLg_BlhgnHPh7gQmg/viewform?usp=sf_link)
-
+> 친구들과 함께, 구글과 함께 질문에 답해보세요!
+> 인상적인 내용을 선정해 여러분에게 소개해드립니다!
 
 ***
 
