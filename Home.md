@@ -12,12 +12,6 @@
 
 ***
 
-[[오늘의 질문(2-1) - 컴퓨터과학, 문제해결, 알고리즘, 데이터구조]](https://docs.google.com/forms/d/e/1FAIpQLScAnRpezrzzHhU14mDocixfT7-stAfeukLg_BlhgnHPh7gQmg/viewform?usp=sf_link)
-> 친구들과 함께, 구글과 함께 질문에 답해보세요!
-> 인상적인 내용을 선정해 여러분에게 소개해드립니다!
-
-***
-
 <b>[2019 정보과학 수업(평가)의 중점]</b><br>
 
 1. 새로운 내용을 스스로 찾아 배울 수 있는 자기주도적 학습 역량
