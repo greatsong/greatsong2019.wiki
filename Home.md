@@ -31,3 +31,5 @@
 [[python 웹 교재(영문Web)]](http://interactivepython.org/runestone/static/pythonds/index.html)
 
 [[python PDF 교재(영문)]](https://www.cs.auckland.ac.nz/courses/compsci105s1c/resources/ProblemSolvingwithAlgorithmsandDataStructures.pdf)
+
+[[코드를 예쁘게 이미지로 저장하기!!]](https://carbon.now.sh/?bg=rgba(171%2C%20184%2C%20195%2C%201)&t=seti&wt=none&l=auto&ds=true&dsyoff=20px&dsblur=68px&wc=true&wa=true&pv=56px&ph=56px&ln=false&fm=Hack&fs=14px&lh=133%25&si=false&es=2x&wm=false)
