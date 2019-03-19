@@ -12,4 +12,4 @@
 ***
 
 ### B. 성찰의 시간
-[[3주차 수업 Reflection(필수)]](https://goo.gl/forms/kWFD9OnBUescVAfZ2)<br>
+[[3주차 수업 Reflection(필수)]](https://goo.gl/forms/6JqVKD6L9iamAYe93)<br>
