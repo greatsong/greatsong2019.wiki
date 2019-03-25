@@ -17,6 +17,6 @@
 - 연구원 : Github 레파지토리 생성 및 버전 관리<br>
 > * 프로젝트 기여도(커밋 참여 횟수)에 따라 팀 내 평가를 달리할 수 있음
 
-
+***
 ### C. 성찰의 시간
 [[4주차 수업 Reflection(필수)]](https://forms.gle/pidzAxee32vuwua37)<br>
