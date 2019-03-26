@@ -13,7 +13,7 @@
 
 ***
 ### C. 오늘의 문제<br>
-[[4주차 코드업 - Stack을 활용한 문제해결]](http://codeup.kr/class.php?class_id=6336)<br>
+[[4주차 코드업 - Stack을 활용한 문제해결]](http://codeup.kr/class.php?class_id=6345)<br>
 
 ***
 ### D. 쉬는 시간에 1학기 프로젝트 파트너와 함께 앉아주세요!<br>
