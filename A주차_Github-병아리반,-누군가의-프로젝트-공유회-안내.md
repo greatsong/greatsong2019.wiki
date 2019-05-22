@@ -7,8 +7,8 @@
 ***
 
 ### A. 오늘의 질문<br>
-> Github을 어떻게 사용하는건가요?[[EHT Project]](https://achael.github.io/_pages/imaging/)]<br>
-> 우리 연구소의 프로젝트를 통해 사람들에게 여러분의 어떤 성장(생각의 깊이와 너비, 태도 등)을 이야기하고 싶은가요?<br>
+> 1. Github을 어떻게 사용하는건가요?[[EHT Project]](https://achael.github.io/_pages/imaging/)]<br>
+> 2. 우리 연구소의 프로젝트를 통해 사람들에게 여러분의 어떤 성장(생각의 깊이와 너비, 태도 등)을 이야기하고 싶은가요?<br>
 
 ***
 ### B. 프로젝트 공유회 미리보기[[Design Thinking Process](http://theelearningcoach.com/wp-content/uploads/2011/12/design-thinking-cycle2.png)]<br>
@@ -26,3 +26,5 @@
 > #1. 페르소나에게 '정중하게' 피드백을 받아서 영상 만드는 것 추천(2학기 프로젝트 연계)<br>
 > #2. 이 프로젝트를 통해 나에 대해 알게된 점들 정리해보기(항해일지)<br>
 > #3. 이 프로젝트를 통해 문제와 문제해결과정(항해일지, 화이트보드, Github 등)에 대해 알게된 점들 정리해보기(항해일지)
+
+### C. 프로젝트 링크 제출하기[(https://forms.gle/VEGR6ARHubVrDGtR7)]<br>
