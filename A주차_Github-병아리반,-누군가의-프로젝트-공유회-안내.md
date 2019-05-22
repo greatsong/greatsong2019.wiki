@@ -7,7 +7,7 @@
 ***
 
 ### A. 오늘의 질문<br>
-> 1. Github을 어떻게 사용하는건가요?[[EHT Project]](https://achael.github.io/_pages/imaging/)]<br>
+> 1. Github을 어떻게 사용하는건가요?[[EHT imaging Project]](https://achael.github.io/_pages/imaging/)]<br>
 > 2. 우리 연구소의 프로젝트를 통해 사람들에게 여러분의 어떤 성장(생각의 깊이와 너비, 태도 등)을 이야기하고 싶은가요?<br>
 
 ***
