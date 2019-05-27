@@ -1,5 +1,3 @@
-[[★수업 시작 전 설문 참여하기![필수]★]](https://forms.gle/73X1EJx383uUacqu5)<br>
-
 <b>[학습목표]<br>
 1. 팀원과 함께 Github Repository를 만들 수 있다.<br>
 2. 팀원과 함께 Github을 활용해 프로젝트 코드를 업데이트할 수 있다.<br>
