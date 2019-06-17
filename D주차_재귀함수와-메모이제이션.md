@@ -9,6 +9,6 @@
 > 2. 재귀 함수를 사용할 때 어떤 경우에 문제가 발생하나요?<br>
 > 3. 그 문제를 해결하기 위해서 메모리를 어떻게 사용하면 좋을까요?<br>
 
-### B. [오늘의 문제해결 - 코드업 바로 가기](https://codeup.kr/class.php?class_id=7578)<br>
+### B. [오늘의 문제해결 - 코드업 바로 가기](https://codeup.kr/class.php?school=109)<br>
 
 ### C. [오늘의 Reflection(모두 작성해주세요!)](https://forms.gle/MuEpvHMa9kFsMoQ79)<br>
