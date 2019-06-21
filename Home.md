@@ -1,6 +1,5 @@
 <b>[2019학년도 한성과학고등학교 정보과학 수업 자료 안내]</b><br>
 ***
-[머신러닝 방과후 마지막 리플렉션](https://forms.gle/WXGoAaQ8eLPxZtpKA)<br>
 [[2019년에도 신청곡은 계속 받습니다!]](https://goo.gl/Xyabw5)
 
 ***
