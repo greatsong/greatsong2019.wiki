@@ -11,14 +11,14 @@
 
 `# 터틀 실행을 위한 파이썬 IDLE 사용방법 : [윈도우키 + R] - [idle] - [File - New]`
 
-`1. import turtle : 터틀 라이브러리 import`
-`2. turtle.Turtle() : 터틀 객체 생성`
-`3. t.ht() : hidden turtle : 보이지 않음`
-`4. t.left(90) : 왼쪽 90도 회전`
-   `- t.right()`
-`5. t.forward(100) : 100만큼 전진 `
-   `- t.backward()`
-`6. 세미콜론(;) 한 줄에 여러 명령 가능`
+`1. import turtle : 터틀 라이브러리 import`<br>
+`2. turtle.Turtle() : 터틀 객체 생성`<br>
+`3. t.ht() : hidden turtle : 보이지 않음`<br>
+`4. t.left(90) : 왼쪽 90도 회전`<br>
+   `- t.right()`<br>
+`5. t.forward(100) : 100만큼 전진 `<br>
+   `- t.backward()`<br>
+`6. 세미콜론(;) 한 줄에 여러 명령 가능`<br>
 
 
 ### C. [오늘의 Reflection(모두 작성해주세요!)](https://forms.gle/MuEpvHMa9kFsMoQ79)<br>
