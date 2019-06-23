@@ -1,0 +1,14 @@
+<b>[학습목표]<br>
+1. 터틀 모듈을 활용하여 다양한 도형을 표현할 수 있다.<br>
+2. 터틀 모듈을 활용해 재귀적 표현을 할 수 있다.<br>
+***
+
+### A. 오늘의 질문<br>
+> 1. 터틀 모듈을 활용해 어떤 도형을 표현할 수 있을까요?<br>
+> 2. 터틀 모듈을 활용해 재귀적으로 어떤 도형을 표현할 수 있을까요?<br>
+
+### B. [오늘의 문제해결 - 교재 바로 가기](http://interactivepython.org/runestone/static/pythonds/Recursion/pythondsintro-VisualizingRecursion.html)<br>
+
+`# 터틀 실행을 위한 파이썬 IDLE 사용방법 : [윈도우키 + R] - [idle] - [File - New]`
+
+### C. [오늘의 Reflection(모두 작성해주세요!)](https://forms.gle/MuEpvHMa9kFsMoQ79)<br>
