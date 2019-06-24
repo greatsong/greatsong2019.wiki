@@ -9,7 +9,7 @@
 
 ### B. [오늘의 문제해결 - 교재 바로 가기](http://interactivepython.org/runestone/static/pythonds/Recursion/pythondsintro-VisualizingRecursion.html)<br>
 
-`# 터틀 실행을 위한 파이썬 IDLE 사용방법 : [프로그램] - [Anaconda3] - [Anaconda Prompt] - [idle] - [File - New]`
+`# 터틀 실행을 위한 파이썬 IDLE 사용방법 : [프로그램] - [Anaconda3] - [Anaconda Prompt] - [검은창에 idle 타이핑] - [Menu - File - New]`
 
 `1. import turtle : 터틀 라이브러리 import`<br>
 `2. turtle.Turtle() : 터틀 객체 생성`<br>
